@@ -1,7 +1,9 @@
 
-import 'package:flutter/cupertino.dart';
+
 import 'package:flutter/material.dart';
+import 'package:flutter_getx_package_project/ProductPage.dart';
 import 'package:get/get.dart';
+
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -9,7 +11,7 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Getx Practice'),backgroundColor: Colors.green,),
+      appBar: AppBar(title: Text('Home Page'),backgroundColor: Colors.green,),
       body: Center(
         child: ElevatedButton(
             onPressed: (){
@@ -55,33 +57,38 @@ class HomePage extends StatelessWidget {
               //    ],
               //   )
               // );
-              
-              Get.bottomSheet(
-                Container(
-                  height: 200,
-                  width: double.infinity,
-                  color: Colors.green,
-                  child: Column(
-                    children: [
-                      Text("A"),
-                      Text("A"),
-                      Text("A"),
-                      Text("A"),
-                      Text("A"),
-                      Text("A"),
-                      Text("A"),
-                      Text("A"),
-                      ElevatedButton(onPressed: ()=>{Get.back(closeOverlays: true)}, child: Text('Close'))
-                    ],
-                  ),
-                ),
-                enableDrag: false,
-                isDismissible: false,
-                // barrierColor: Colors.red[100]!.withOpacity(0.5), // 50% transparent
-                barrierColor: Colors.red[100], // 50% transparent
 
-              );
-              
+              // bottom sheet
+              // Get.bottomSheet(
+              //   Container(
+              //     height: 200,
+              //     width: double.infinity,
+              //     color: Colors.green,
+              //     child: Column(
+              //       children: [
+              //         Text("A"),
+              //         Text("A"),
+              //         Text("A"),
+              //         Text("A"),
+              //         Text("A"),
+              //         Text("A"),
+              //         Text("A"),
+              //         Text("A"),
+              //         ElevatedButton(onPressed: ()=>{Get.back(closeOverlays: true)}, child: Text('Close'))
+              //       ],
+              //     ),
+              //   ),
+              //   enableDrag: false,
+              //   isDismissible: false,
+              //   // barrierColor: Colors.red[100]!.withOpacity(0.5), // 50% transparent
+              //   barrierColor: Colors.red[100], // 50% transparent
+              //
+              // );
+
+              // Get.to(Productpage()); //back kora jai
+              // Get.off(Productpage()); //back kora jai  na
+              Get.offAll(Productpage()); //back kora jai  na sob clear hoyejai
+
             },
             child: Text('Click Me'),
         ),
