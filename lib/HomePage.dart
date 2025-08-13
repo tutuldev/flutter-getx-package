@@ -29,31 +29,59 @@ class HomePage extends StatelessWidget {
               //   animationDuration: Duration(milliseconds: 1500)
               // );
 
-              Get.defaultDialog(
-                title: "Delete Alart",
-                titlePadding: EdgeInsets.all(10),
-                titleStyle: TextStyle(color: Colors.black),
+              // getx dialog box
+              // Get.defaultDialog(
+              //   title: "Delete Alart",
+              //   titlePadding: EdgeInsets.all(10),
+              //   titleStyle: TextStyle(color: Colors.black),
+              //
+              //   middleText: "Once Delete you can't get it back",
+              //   middleTextStyle: TextStyle(color: Colors.white),
+              //
+              //   backgroundColor: Colors.green,
+              //   radius: 4,
+              //   textConfirm: "Confirm",
+              //   textCancel: "Not Now",
+              //   cancelTextColor: Colors.white,
+              //   confirmTextColor: Colors.white,
+              //   onCancel: ()=>{Get.back(closeOverlays: true)},
+              //   onConfirm: ()=>{Get.back(closeOverlays: true)},
+              //   barrierDismissible: false,
+              //   content: Column(
+              //    children: [
+              //      Text("Hellow 1"),
+              //      Text("Hellow 2"),
+              //      Text("Hellow 3"),
+              //    ],
+              //   )
+              // );
+              
+              Get.bottomSheet(
+                Container(
+                  height: 200,
+                  width: double.infinity,
+                  color: Colors.green,
+                  child: Column(
+                    children: [
+                      Text("A"),
+                      Text("A"),
+                      Text("A"),
+                      Text("A"),
+                      Text("A"),
+                      Text("A"),
+                      Text("A"),
+                      Text("A"),
+                      ElevatedButton(onPressed: ()=>{Get.back(closeOverlays: true)}, child: Text('Close'))
+                    ],
+                  ),
+                ),
+                enableDrag: false,
+                isDismissible: false,
+                // barrierColor: Colors.red[100]!.withOpacity(0.5), // 50% transparent
+                barrierColor: Colors.red[100], // 50% transparent
 
-                middleText: "Once Delete you can't get it back",
-                middleTextStyle: TextStyle(color: Colors.white),
-
-                backgroundColor: Colors.green,
-                radius: 4,
-                textConfirm: "Confirm",
-                textCancel: "Not Now",
-                cancelTextColor: Colors.white,
-                confirmTextColor: Colors.white,
-                onCancel: ()=>{Get.back(closeOverlays: true)},
-                onConfirm: ()=>{Get.back(closeOverlays: true)},
-                barrierDismissible: false,
-                content: Column(
-                 children: [
-                   Text("Hellow 1"),
-                   Text("Hellow 2"),
-                   Text("Hellow 3"),
-                 ],
-                )
               );
+              
             },
             child: Text('Click Me'),
         ),
