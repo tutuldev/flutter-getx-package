@@ -13,19 +13,46 @@ class HomePage extends StatelessWidget {
       body: Center(
         child: ElevatedButton(
             onPressed: (){
-              Get.snackbar(
-                  "Hi", "Hellow Getx",
-                snackPosition: SnackPosition.BOTTOM,
-                showProgressIndicator: true,
+              // snack bar practice
+              // Get.snackbar(
+              //     "Hi", "Hellow Getx",
+              //   snackPosition: SnackPosition.BOTTOM,
+              //   showProgressIndicator: true,
+              //   backgroundColor: Colors.green,
+              //   colorText: Colors.white,
+              //   borderRadius: 2,
+              //   margin: EdgeInsets.all(10),
+              //   padding: EdgeInsets.all(5),
+              //   icon: Icon(Icons.add_circle_outline, color: Colors.white),
+              //   isDismissible: false,
+              //   duration: Duration(seconds: 2),
+              //   animationDuration: Duration(milliseconds: 1500)
+              // );
+
+              Get.defaultDialog(
+                title: "Delete Alart",
+                titlePadding: EdgeInsets.all(10),
+                titleStyle: TextStyle(color: Colors.black),
+
+                middleText: "Once Delete you can't get it back",
+                middleTextStyle: TextStyle(color: Colors.white),
+
                 backgroundColor: Colors.green,
-                colorText: Colors.white,
-                borderRadius: 2,
-                margin: EdgeInsets.all(10),
-                padding: EdgeInsets.all(5),
-                icon: Icon(Icons.add_circle_outline, color: Colors.white),
-                isDismissible: false,
-                duration: Duration(seconds: 2),
-                animationDuration: Duration(milliseconds: 1500)
+                radius: 4,
+                textConfirm: "Confirm",
+                textCancel: "Not Now",
+                cancelTextColor: Colors.white,
+                confirmTextColor: Colors.white,
+                onCancel: ()=>{Get.back(closeOverlays: true)},
+                onConfirm: ()=>{Get.back(closeOverlays: true)},
+                barrierDismissible: false,
+                content: Column(
+                 children: [
+                   Text("Hellow 1"),
+                   Text("Hellow 2"),
+                   Text("Hellow 3"),
+                 ],
+                )
               );
             },
             child: Text('Click Me'),
