@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 class Productpage extends StatelessWidget {
   const Productpage({super.key});
@@ -11,7 +12,7 @@ class Productpage extends StatelessWidget {
       body: Center(
         child: ElevatedButton(
           onPressed: (){
-
+            Get.toNamed("/");
           },
           child: Text('Click Me'),
         ),

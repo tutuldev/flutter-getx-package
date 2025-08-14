@@ -87,8 +87,12 @@ class HomePage extends StatelessWidget {
 
               // Get.to(Productpage()); //back kora jai
               // Get.off(Productpage()); //back kora jai  na
-              Get.offAll(Productpage()); //back kora jai  na sob clear hoyejai
+              // Get.offAll(Productpage()); //back kora jai  na sob clear hoyejai
 
+
+              // name route
+
+              Get.toNamed("/product");
             },
             child: Text('Click Me'),
         ),
