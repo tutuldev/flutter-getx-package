@@ -12,7 +12,9 @@ class Productpage extends StatelessWidget {
       body: Center(
         child: ElevatedButton(
           onPressed: (){
-            Get.toNamed("/");
+            // Get.toNamed("/"); //routing history thakbe
+            // Get.offNamed("/"); //routing history thakbe na
+            Get.offAllNamed("/"); //routing history thakbe na ektaw thakbe na
           },
           child: Text('Click Me'),
         ),
